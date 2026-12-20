@@ -3948,7 +3948,7 @@
   },
   {
    "name": "d-design",
-   "description": null,
+   "description": "Open-source AI deck maker that designs, not templates. Type a brief and get a designer-quality presentation as one offline HTML file, with every slide checked in Chromium and every number traced to a source.",
    "url": "https://github.com/KirtanUgreja/d-design",
    "homepage": null,
    "stars": 1,
