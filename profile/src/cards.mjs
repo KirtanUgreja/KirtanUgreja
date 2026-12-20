@@ -88,7 +88,7 @@ export function numbers(p, s) {
     [fmt(s.totals.all), 'contributions since I joined GitHub'],
     [fmt(s.totals.lastYear), 'contributions in the last 12 months'],
     [String(longest), 'days in my longest streak'],
-    [fmt(s.repoCount), 'repositories, public and private'],
+    [fmt(s.repoCount), s.repoCount > s.publicRepos.length ? 'repositories, public and private' : 'public repositories'],
   ];
   return {
     key: 'numbers', width: 100, themed: true, href: `https://github.com/${p.login}`,
