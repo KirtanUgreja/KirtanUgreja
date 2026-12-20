@@ -1,0 +1,247 @@
+{
+  "login": "KirtanUgreja",
+  "name": "Kirtan Ugreja",
+  "initials": "KU",
+  "role": "AI / ML Application Developer",
+  "headline": [
+    "I build AI that",
+    "turns talk into",
+    "working software."
+  ],
+  "intro": "AI / ML application developer and co-founder of Swarvani AI. I ship real tools, not demos.",
+  "status": "Open to collaborate",
+  "heroStyle": "name",
+  "story": {
+    "headline": [
+      "I turn conversations",
+      "into working",
+      "software."
+    ],
+    "liveLabel": "Live, in a client meeting",
+    "quote": "We need a quotation module for our sales team",
+    "result": "Clickable prototype ready"
+  },
+  "facts": [
+    {
+      "title": "AI / ML developer",
+      "text": "Agents, automation, backend"
+    },
+    {
+      "title": "Co-founder, Swarvani AI",
+      "text": "Product and technology"
+    },
+    {
+      "title": "Open to collaborate",
+      "text": "Hackathons, AI tools, startups"
+    }
+  ],
+  "about": [
+    "I build AI-powered apps and automations, and I care most about the part where real people use them.",
+    "Co-founder of **Swarvani AI**, where I build the whole product: AI, web app, cloud and security.",
+    "Comfortable across backend systems, APIs, LLM agents and n8n workflows.",
+    "Computer science student who learns by shipping projects. Daily Linux user."
+  ],
+  "feature": {
+    "name": "Swarvani AI",
+    "role": "Co-founder, Product & Technology",
+    "url": "swarvani.com",
+    "href": "https://www.swarvani.com",
+    "headline": "A client meeting should end with something to click.",
+    "text": "Swarvani builds a clickable prototype live, while the client is still talking.",
+    "steps": [
+      {
+        "title": "It listens",
+        "text": "Transcribes the meeting, even when people mix English and Gujarati, and pulls out the requirements."
+      },
+      {
+        "title": "It builds",
+        "text": "AI agents build a web app page by page, with sample data that suits the client's business."
+      },
+      {
+        "title": "It writes the scope",
+        "text": "When the meeting ends, the agency gets a document of what was discussed."
+      }
+    ]
+  },
+  "now": [
+    {
+      "label": "Building",
+      "title": "Swarvani AI",
+      "bullets": [
+        "Live prototypes from client meetings",
+        "Speech, AI agents, web app and cloud"
+      ]
+    },
+    {
+      "label": "Shipping",
+      "title": "Tools for AI coding agents",
+      "bullets": [
+        "ShipSafe guardrails for any stack",
+        "claude-notify and claude-bootstrap"
+      ]
+    },
+    {
+      "label": "Learning",
+      "title": "ML and data science",
+      "bullets": [
+        "Python, pandas and model training",
+        "n8n workflows that connect LLMs to real apps"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "jev-mail",
+      "name": "Jev Mail",
+      "href": "https://github.com/KirtanUgreja/jev-mail",
+      "lang": "JavaScript",
+      "tag": "Chrome extension",
+      "art": "mail",
+      "text": "AI Gmail organizer that labels, sorts and bulk-cleans junk with undo. Your own key, no server."
+    },
+    {
+      "repo": "shipsafe",
+      "name": "ShipSafe",
+      "href": "https://github.com/KirtanUgreja/shipsafe",
+      "lang": "Shell",
+      "tag": "Agent skills",
+      "art": "check",
+      "text": "Security and code-quality guardrails for any stack, in Claude Code, Cursor, Codex and more."
+    },
+    {
+      "repo": "CodeForge-IDE",
+      "name": "CodeForge IDE",
+      "href": "https://github.com/KirtanUgreja/CodeForge-IDE",
+      "lang": "TypeScript",
+      "tag": "Browser IDE",
+      "art": "app",
+      "text": "A browser IDE with a sandbox per language, a terminal, Git and an AI assistant."
+    },
+    {
+      "repo": "claude-notify",
+      "name": "claude-notify",
+      "href": "https://github.com/KirtanUgreja/claude-notify",
+      "lang": "Shell",
+      "tag": "CLI",
+      "art": "bell",
+      "text": "A sound and a desktop notification when Claude Code is waiting on you."
+    },
+    {
+      "repo": "claude-bootstrap",
+      "name": "claude-bootstrap",
+      "href": "https://github.com/KirtanUgreja/claude-bootstrap",
+      "lang": "JavaScript",
+      "tag": "CLI",
+      "art": "terminal",
+      "text": "One command that sets up any project folder for Claude Code."
+    },
+    {
+      "repo": "CommitChain",
+      "name": "CommitChain",
+      "href": "https://github.com/KirtanUgreja/CommitChain",
+      "lang": "TypeScript",
+      "tag": "Web3 app",
+      "art": "chain",
+      "text": "Stake ETH on a personal goal. Friends verify on-chain, and you win it back or lose it."
+    }
+  ],
+  "shippedExclude": [
+    "KirtanUgreja",
+    "PRBot-test"
+  ],
+  "stack": [
+    {
+      "group": "Languages",
+      "icons": [
+        "python",
+        "typescript",
+        "javascript",
+        "kotlin",
+        "php"
+      ]
+    },
+    {
+      "group": "AI and data",
+      "icons": [
+        "claude",
+        "langchain",
+        "huggingface",
+        "ollama",
+        "pandas",
+        "numpy",
+        "scikitlearn",
+        "jupyter"
+      ]
+    },
+    {
+      "group": "Frameworks",
+      "icons": [
+        "fastapi",
+        "django",
+        "streamlit",
+        "nextdotjs",
+        "react",
+        "nodedotjs",
+        "tailwindcss"
+      ]
+    },
+    {
+      "group": "Automation and tools",
+      "icons": [
+        "n8n",
+        "docker",
+        "git",
+        "github",
+        "linux",
+        "postgresql",
+        "supabase",
+        "vercel"
+      ]
+    }
+  ],
+  "iconNames": {
+    "nextdotjs": "Next.js",
+    "nodedotjs": "Node.js",
+    "scikitlearn": "scikit-learn",
+    "huggingface": "Hugging Face",
+    "tailwindcss": "Tailwind"
+  },
+  "closing": [
+    "Let's build something",
+    "people can click."
+  ],
+  "contact": [
+    {
+      "title": "Kirtan Ugreja",
+      "text": "AI / ML application developer"
+    },
+    {
+      "title": "GitHub",
+      "text": "@KirtanUgreja"
+    },
+    {
+      "title": "Swarvani AI",
+      "text": "swarvani.com"
+    }
+  ],
+  "links": [
+    {
+      "key": "portfolio",
+      "label": "See my portfolio",
+      "hint": "kirtan-portfolio-sigma.vercel.app",
+      "href": "https://kirtan-portfolio-sigma.vercel.app"
+    },
+    {
+      "key": "github",
+      "label": "Follow on GitHub",
+      "hint": "@KirtanUgreja",
+      "href": "https://github.com/KirtanUgreja"
+    },
+    {
+      "key": "swarvani",
+      "label": "Visit Swarvani AI",
+      "hint": "swarvani.com",
+      "href": "https://www.swarvani.com"
+    }
+  ]
+}

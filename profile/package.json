@@ -1,0 +1,17 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/index.mjs",
+    "offline": "node src/index.mjs --offline",
+    "preview": "node src/index.mjs --offline --static"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "simple-icons": "^16.41.0",
+    "subset-font": "^2.10.0"
+  }
+}
