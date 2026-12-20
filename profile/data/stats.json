@@ -1,24 +1,24 @@
 {
  "createdAt": "2025-06-06",
  "followers": 5,
- "mergedPRs": 38,
- "repoCount": 19,
- "stars": 7,
+ "mergedPRs": 31,
+ "repoCount": 14,
+ "stars": 6,
  "totals": {
-  "all": 2614,
-  "commits": 469,
-  "prs": 42,
-  "issues": 5,
-  "lastYear": 2434
+  "all": 2568,
+  "commits": 441,
+  "prs": 35,
+  "issues": 2,
+  "lastYear": 2423
  },
  "years": [
   {
    "year": 2025,
-   "total": 190
+   "total": 155
   },
   {
    "year": 2026,
-   "total": 2424
+   "total": 2413
   }
  ],
  "days": [
@@ -180,7 +180,7 @@
   ],
   [
    "2025-07-15",
-   3
+   0
   ],
   [
    "2025-07-16",
@@ -352,7 +352,7 @@
   ],
   [
    "2025-08-27",
-   6
+   0
   ],
   [
    "2025-08-28",
@@ -528,11 +528,11 @@
   ],
   [
    "2025-10-10",
-   12
+   0
   ],
   [
    "2025-10-11",
-   20
+   6
   ],
   [
    "2025-10-12",
@@ -1188,7 +1188,7 @@
   ],
   [
    "2026-03-24",
-   6
+   4
   ],
   [
    "2026-03-25",
@@ -1212,7 +1212,7 @@
   ],
   [
    "2026-03-30",
-   2
+   0
   ],
   [
    "2026-03-31",
@@ -1220,7 +1220,7 @@
   ],
   [
    "2026-04-01",
-   3
+   2
   ],
   [
    "2026-04-02",
@@ -1312,15 +1312,15 @@
   ],
   [
    "2026-04-24",
-   1
+   0
   ],
   [
    "2026-04-25",
-   1
+   0
   ],
   [
    "2026-04-26",
-   1
+   0
   ],
   [
    "2026-04-27",
@@ -2196,7 +2196,7 @@
   ],
   [
    "2026-12-01",
-   10
+   9
   ],
   [
    "2026-12-02",
@@ -2248,7 +2248,7 @@
   ],
   [
    "2026-12-14",
-   39
+   38
   ],
   [
    "2026-12-15",
@@ -2256,7 +2256,7 @@
   ],
   [
    "2026-12-16",
-   12
+   11
   ],
   [
    "2026-12-17",
@@ -2677,7 +2677,7 @@
    ],
    [
     "2026-03-24",
-    6
+    4
    ],
    [
     "2026-03-25",
@@ -2703,7 +2703,7 @@
    ],
    [
     "2026-03-30",
-    2
+    0
    ],
    [
     "2026-03-31",
@@ -2711,7 +2711,7 @@
    ],
    [
     "2026-04-01",
-    3
+    2
    ],
    [
     "2026-04-02",
@@ -2809,17 +2809,17 @@
    ],
    [
     "2026-04-24",
-    1
+    0
    ],
    [
     "2026-04-25",
-    1
+    0
    ]
   ],
   [
    [
     "2026-04-26",
-    1
+    0
    ],
    [
     "2026-04-27",
@@ -3757,7 +3757,7 @@
    ],
    [
     "2026-12-01",
-    10
+    9
    ],
    [
     "2026-12-02",
@@ -3813,7 +3813,7 @@
    ],
    [
     "2026-12-14",
-    39
+    38
    ],
    [
     "2026-12-15",
@@ -3821,7 +3821,7 @@
    ],
    [
     "2026-12-16",
-    12
+    11
    ],
    [
     "2026-12-17",
@@ -3846,27 +3846,27 @@
  "languages": [
   {
    "name": "JavaScript",
-   "size": 9041151,
+   "size": 9018239,
    "color": "#f1e05a"
   },
   {
    "name": "TypeScript",
-   "size": 4697465,
+   "size": 3346460,
    "color": "#3178c6"
   },
   {
    "name": "HTML",
-   "size": 1306705,
+   "size": 1306033,
    "color": "#e34c26"
   },
   {
    "name": "Python",
-   "size": 819133,
+   "size": 806309,
    "color": "#3572A5"
   },
   {
    "name": "CSS",
-   "size": 391238,
+   "size": 349853,
    "color": "#663399"
   },
   {
@@ -3881,7 +3881,7 @@
   },
   {
    "name": "Shell",
-   "size": 89591,
+   "size": 66903,
    "color": "#89e051"
   },
   {
@@ -4017,36 +4017,6 @@
    "langColor": "#3178c6"
   },
   {
-   "name": "PRBot-test",
-   "description": null,
-   "url": "https://github.com/KirtanUgreja/PRBot-test",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-04-26",
-   "lang": null,
-   "langColor": null
-  },
-  {
-   "name": "PRBot",
-   "description": "Agentic GitHub PR Code Reviewer ",
-   "url": "https://github.com/KirtanUgreja/PRBot",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-04-25",
-   "lang": null,
-   "langColor": null
-  },
-  {
-   "name": "VibeLens",
-   "description": "Goal: using a simple command inside any project destination get a full webview of which file if connected whith which file like imports and exports and api routs etc along with ai explination with BYOK.",
-   "url": "https://github.com/KirtanUgreja/VibeLens",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-03-24",
-   "lang": "TypeScript",
-   "langColor": "#3178c6"
-  },
-  {
    "name": "Kirtan-Portfolio",
    "description": "its my portfolio.",
    "url": "https://github.com/KirtanUgreja/Kirtan-Portfolio",
@@ -4077,16 +4047,6 @@
    "langColor": "#3178c6"
   },
   {
-   "name": "IPO-Matchmaker-404-THUGS",
-   "description": "partnership based IPO buying system ( hackathon edition).",
-   "url": "https://github.com/KirtanUgreja/IPO-Matchmaker-404-THUGS",
-   "homepage": null,
-   "stars": 1,
-   "pushedAt": "2025-10-11",
-   "lang": "TypeScript",
-   "langColor": "#3178c6"
-  },
-  {
    "name": "ODOO-x-Expense-Management",
    "description": "Simple expense management for the team manager for their expense on employs(hackathon edition)",
    "url": "https://github.com/KirtanUgreja/ODOO-x-Expense-Management",
@@ -4095,16 +4055,6 @@
    "pushedAt": "2025-10-05",
    "lang": "TypeScript",
    "langColor": "#3178c6"
-  },
-  {
-   "name": "streamlit-chat-app",
-   "description": "Simple streamlit chat app with free llm which can be found from a4f.co",
-   "url": "https://github.com/KirtanUgreja/streamlit-chat-app",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2025-08-26",
-   "lang": "Python",
-   "langColor": "#3572A5"
   },
   {
    "name": "SwapSkills",
