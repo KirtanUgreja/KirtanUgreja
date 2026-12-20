@@ -1,15 +1,15 @@
 {
  "createdAt": "2025-06-06",
  "followers": 5,
- "mergedPRs": 31,
- "repoCount": 14,
- "stars": 6,
+ "mergedPRs": 19,
+ "repoCount": 10,
+ "stars": 4,
  "totals": {
-  "all": 2568,
-  "commits": 441,
-  "prs": 35,
-  "issues": 2,
-  "lastYear": 2423
+  "all": 2569,
+  "commits": 393,
+  "prs": 21,
+  "issues": 1,
+  "lastYear": 2424
  },
  "years": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "year": 2026,
-   "total": 2413
+   "total": 2414
   }
  ],
  "days": [
@@ -2272,7 +2272,7 @@
   ],
   [
    "2026-12-20",
-   3
+   4
   ]
  ],
  "calendar": [
@@ -3839,19 +3839,19 @@
   [
    [
     "2026-12-20",
-    3
+    4
    ]
   ]
  ],
  "languages": [
   {
    "name": "JavaScript",
-   "size": 9018239,
+   "size": 8984491,
    "color": "#f1e05a"
   },
   {
    "name": "TypeScript",
-   "size": 3346460,
+   "size": 1601509,
    "color": "#3178c6"
   },
   {
@@ -3866,13 +3866,8 @@
   },
   {
    "name": "CSS",
-   "size": 349853,
+   "size": 302580,
    "color": "#663399"
-  },
-  {
-   "name": "PHP",
-   "size": 243709,
-   "color": "#4F5D95"
   },
   {
    "name": "Rust",
@@ -3881,23 +3876,13 @@
   },
   {
    "name": "Shell",
-   "size": 66903,
+   "size": 65054,
    "color": "#89e051"
   },
   {
    "name": "Go",
    "size": 36363,
    "color": "#00ADD8"
-  },
-  {
-   "name": "PowerShell",
-   "size": 25867,
-   "color": "#012456"
-  },
-  {
-   "name": "PLpgSQL",
-   "size": 20674,
-   "color": "#336790"
   },
   {
    "name": "Dockerfile",
@@ -3910,19 +3895,24 @@
    "color": "#b07219"
   },
   {
+   "name": "PowerShell",
+   "size": 4459,
+   "color": "#012456"
+  },
+  {
    "name": "Solidity",
    "size": 4289,
    "color": "#AA6746"
   },
   {
+   "name": "PLpgSQL",
+   "size": 3917,
+   "color": "#336790"
+  },
+  {
    "name": "Mako",
    "size": 596,
    "color": "#7e858d"
-  },
-  {
-   "name": "Batchfile",
-   "size": 546,
-   "color": "#C1F12E"
   }
  ],
  "publicRepos": [
@@ -4025,46 +4015,6 @@
    "pushedAt": "2026-03-24",
    "lang": "TypeScript",
    "langColor": "#3178c6"
-  },
-  {
-   "name": "ODOO-x-HRFLOW",
-   "description": "A HR management tool made for Odoo hackathon.",
-   "url": "https://github.com/KirtanUgreja/ODOO-x-HRFLOW",
-   "homepage": "https://odoo-x-hrflow.vercel.app",
-   "stars": 0,
-   "pushedAt": "2026-02-26",
-   "lang": "TypeScript",
-   "langColor": "#3178c6"
-  },
-  {
-   "name": "ODOO-x-Amalthea-OneFlow",
-   "description": "full management edition from customer service who bring proect to employee to complete project and deliver and payments and all. (Hackathon edition)",
-   "url": "https://github.com/KirtanUgreja/ODOO-x-Amalthea-OneFlow",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2025-11-09",
-   "lang": "TypeScript",
-   "langColor": "#3178c6"
-  },
-  {
-   "name": "ODOO-x-Expense-Management",
-   "description": "Simple expense management for the team manager for their expense on employs(hackathon edition)",
-   "url": "https://github.com/KirtanUgreja/ODOO-x-Expense-Management",
-   "homepage": null,
-   "stars": 1,
-   "pushedAt": "2025-10-05",
-   "lang": "TypeScript",
-   "langColor": "#3178c6"
-  },
-  {
-   "name": "SwapSkills",
-   "description": "Develop a Skill Swap Platform - a mini application that enables users to list their skills and request others in return",
-   "url": "https://github.com/KirtanUgreja/SwapSkills",
-   "homepage": null,
-   "stars": 1,
-   "pushedAt": "2025-07-12",
-   "lang": "PHP",
-   "langColor": "#4F5D95"
   }
  ]
 }
