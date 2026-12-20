@@ -32,7 +32,8 @@ s ??= JSON.parse(await readFile(STATS, 'utf8'));
 // ---------- tiles, in README order ----------
 const featured = new Set(p.projects.map(x => x.repo));
 const skip = new Set(p.shippedExclude || []);
-const recent = s.publicRepos.filter(r => !featured.has(r.name) && !skip.has(r.name)).slice(0, 4);
+const recent = s.publicRepos.filter(r => !featured.has(r.name) && !skip.has(r.name)).slice(0, 4)
+  .map(r => ({ ...r, description: p.descriptions?.[r.name] || r.description }));
 
 const rows = [
   [hero(p)],

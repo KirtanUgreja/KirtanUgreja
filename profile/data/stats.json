@@ -1,8 +1,8 @@
 {
  "createdAt": "2025-06-06",
  "followers": 5,
- "mergedPRs": 38,
- "repoCount": 19,
+ "mergedPRs": 498,
+ "repoCount": 32,
  "stars": 7,
  "totals": {
   "all": 2613,
@@ -160,11 +160,11 @@
   ],
   [
    "2025-07-10",
-   1
+   0
   ],
   [
    "2025-07-11",
-   7
+   8
   ],
   [
    "2025-07-12",
@@ -952,11 +952,11 @@
   ],
   [
    "2026-01-24",
-   1
+   0
   ],
   [
    "2026-01-25",
-   4
+   5
   ],
   [
    "2026-01-26",
@@ -1716,11 +1716,11 @@
   ],
   [
    "2026-08-03",
-   10
+   9
   ],
   [
    "2026-08-04",
-   48
+   49
   ],
   [
    "2026-08-05",
@@ -2423,13 +2423,13 @@
    ],
    [
     "2026-01-24",
-    1
+    0
    ]
   ],
   [
    [
     "2026-01-25",
-    4
+    5
    ],
    [
     "2026-01-26",
@@ -3243,11 +3243,11 @@
    ],
    [
     "2026-08-03",
-    10
+    9
    ],
    [
     "2026-08-04",
-    48
+    49
    ],
    [
     "2026-08-05",
@@ -3846,28 +3846,48 @@
  "languages": [
   {
    "name": "JavaScript",
-   "size": 9041151,
+   "size": 37314791,
    "color": "#f1e05a"
   },
   {
+   "name": "Python",
+   "size": 27772876,
+   "color": "#3572A5"
+  },
+  {
    "name": "TypeScript",
-   "size": 4697465,
+   "size": 12526402,
    "color": "#3178c6"
   },
   {
    "name": "HTML",
-   "size": 1306705,
+   "size": 4347667,
    "color": "#e34c26"
   },
   {
-   "name": "Python",
-   "size": 819133,
-   "color": "#3572A5"
+   "name": "CSS",
+   "size": 2157185,
+   "color": "#663399"
   },
   {
-   "name": "CSS",
-   "size": 391238,
-   "color": "#663399"
+   "name": "PLpgSQL",
+   "size": 1635395,
+   "color": "#336790"
+  },
+  {
+   "name": "Jupyter Notebook",
+   "size": 876499,
+   "color": "#DA5B0B"
+  },
+  {
+   "name": "Rust",
+   "size": 751375,
+   "color": "#dea584"
+  },
+  {
+   "name": "Kotlin",
+   "size": 292333,
+   "color": "#A97BFF"
   },
   {
    "name": "PHP",
@@ -3875,39 +3895,44 @@
    "color": "#4F5D95"
   },
   {
-   "name": "Rust",
-   "size": 184525,
-   "color": "#dea584"
-  },
-  {
-   "name": "Shell",
-   "size": 89591,
-   "color": "#89e051"
-  },
-  {
    "name": "Go",
-   "size": 36363,
+   "size": 145452,
    "color": "#00ADD8"
   },
   {
+   "name": "Shell",
+   "size": 101427,
+   "color": "#89e051"
+  },
+  {
+   "name": "Cython",
+   "size": 64699,
+   "color": "#fedf5b"
+  },
+  {
+   "name": "Dart",
+   "size": 41962,
+   "color": "#00B4AB"
+  },
+  {
    "name": "PowerShell",
-   "size": 25867,
+   "size": 34900,
    "color": "#012456"
   },
   {
-   "name": "PLpgSQL",
-   "size": 20674,
-   "color": "#336790"
+   "name": "Java",
+   "size": 33144,
+   "color": "#b07219"
+  },
+  {
+   "name": "Svelte",
+   "size": 20459,
+   "color": "#ff3e00"
   },
   {
    "name": "Dockerfile",
-   "size": 8955,
+   "size": 10680,
    "color": "#384d54"
-  },
-  {
-   "name": "Java",
-   "size": 8286,
-   "color": "#b07219"
   },
   {
    "name": "Solidity",

@@ -317,6 +317,15 @@ function art(kind, px, py, pw, ph, t, seed) {
           `<path class="pop" style="animation-delay:${200 + i * 250}ms" d="${sq(x, Y0 + ph / 2 - 25, 50, 50, 13)}" fill="${c}"/>` +
           (i === 1 ? `<circle class="pulse" cx="${x + 25}" cy="${Y0 + ph / 2}" r="7" fill="#fff"/><circle cx="${x + 25}" cy="${Y0 + ph / 2}" r="7" fill="#fff"/>` : '');
       }).join('');
+    case 'deck': { // a designed slide, then the deck behind it, then a QA pass
+      const sx = X0 + 18, sy = Y0 + 16, sw = pw - 36, sh = 78;
+      return `<path class="pop" style="animation-delay:150ms" d="${sq(sx, sy, sw, sh, 8)}" fill="#FFFFFF"/>` +
+        ln(sx + 14, sy + 16, 92, ORANGE, 350, 12) +
+        `<text class="h fade" style="animation-delay:550ms" x="${sx + 14}" y="${sy + 62}" font-size="26" fill="${ORANGE}">92%</text>` +
+        ln(sx + 118, sy + 46, sw - 134, t.panelInk, 600) + ln(sx + 118, sy + 60, (sw - 134) * 0.7, t.panelInk, 700) +
+        [0, 1, 2, 3].map(i => `<path class="pop" style="animation-delay:${800 + i * 120}ms" d="${sq(sx + i * ((sw + 8) / 4), sy + sh + 12, (sw + 8) / 4 - 8, 24, 5)}" fill="${[ORANGE, '#1C1612', TINTS[2], TINTS[1]][i]}"/>`).join('') +
+        `<g class="pop" style="animation-delay:1400ms"><circle cx="${sx + sw - 4}" cy="${sy + 4}" r="11" fill="#1C1612"/><path d="M${sx + sw - 9},${sy + 4}l3.5,3.5l6,-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+    }
     default: // a document writing itself
       return `<path class="pop" d="${sq(X0 + 40, Y0 + 14, pw - 80, ph - 28, 10)}" fill="#FFFFFF"/>` + ln(X0 + 56, Y0 + 30, 70, ORANGE, 300, 10) +
         [0, 1, 2, 3].map(i => ln(X0 + 56, Y0 + 54 + i * 16, [130, 120, 70, 110][i], t.panelInk, 450 + i * 150)).join('');
@@ -378,13 +387,12 @@ export function shipped(p, repos) {
 
 // =============== tools (deck: table rows, with icon chips) ===============
 export function stack(p) {
+  // An item is a simple-icons slug, or plain text for tools that have no icon (they get a letter badge).
   const all = p.stack.flatMap(g => g.icons);
-  const missing = all.filter(x => !icon(x));
-  if (missing.length) console.warn(`stack: no simple-icons glyph for ${missing.join(', ')}`);
-  const name = slug => p.iconNames?.[slug] || icon(slug).title;
+  const name = it => p.iconNames?.[it] || (icon(it) ? icon(it).title : it);
   return {
     key: 'stack', width: 100, themed: true, href: `https://github.com/${p.login}?tab=repositories`,
-    alt: `Tools I use: ${all.filter(icon).map(name).join(', ')}`,
+    alt: `Tools I use: ${all.map(name).join(', ')}`,
     draw: async (th, still) => {
       const t = THEMES[th];
       const cx0 = 268, ch = 38, gapX = 10, gapY = 10;
@@ -392,13 +400,14 @@ export function stack(p) {
       for (const g of p.stack) {
         out += `<rect x="${X}" y="${y}" width="${R - X}" height="1" fill="${t.rule}"/>`;
         let x = cx0, row = 0;
-        const chips = g.icons.filter(icon).map(slug => {
+        const chips = g.icons.map(slug => {
           const nm = name(slug);
           const cw = 44 + measure(nm, 15, 400) + 14;
           if (x + cw > R) { x = cx0; row++; }
           const yy = y + 20 + row * (ch + gapY);
           const s = `<g class="pop" style="animation-delay:${150 + k++ * 30}ms"><path d="${sq(x, yy, cw, ch, 11)}" fill="${t.card}" stroke="${t.rule}"/>` +
-            glyph(slug, x + 13, yy + 10, 18, t.ink) +
+            (icon(slug) ? glyph(slug, x + 13, yy + 10, 18, t.ink)
+              : `<circle cx="${x + 22}" cy="${yy + 19}" r="10" fill="${t.ink}"/><text class="h" x="${x + 22}" y="${yy + 23}" text-anchor="middle" font-size="11" fill="${t.bg}">${esc(nm[0])}</text>`) +
             `<text class="r" x="${x + 42}" y="${yy + 24.5}" font-size="15" fill="${t.body}">${esc(nm)}</text></g>`;
           x += cw + gapX;
           return s;

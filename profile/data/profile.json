@@ -76,8 +76,8 @@
       "label": "Shipping",
       "title": "Tools for AI coding agents",
       "bullets": [
-        "ShipSafe guardrails for any stack",
-        "claude-notify and claude-bootstrap"
+        "d-design: AI decks that look designed",
+        "ShipSafe, claude-notify and claude-bootstrap"
       ]
     },
     {
@@ -90,6 +90,15 @@
     }
   ],
   "projects": [
+    {
+      "repo": "d-design",
+      "name": "d-design",
+      "href": "https://github.com/KirtanUgreja/d-design",
+      "lang": "Python",
+      "tag": "AI deck maker",
+      "art": "deck",
+      "text": "Type a brief, get a designer-made deck as one offline HTML file. Every slide is checked in Chromium."
+    },
     {
       "repo": "jev-mail",
       "name": "Jev Mail",
@@ -107,15 +116,6 @@
       "tag": "Agent skills",
       "art": "check",
       "text": "Security and code-quality guardrails for any stack, in Claude Code, Cursor, Codex and more."
-    },
-    {
-      "repo": "CodeForge-IDE",
-      "name": "CodeForge IDE",
-      "href": "https://github.com/KirtanUgreja/CodeForge-IDE",
-      "lang": "TypeScript",
-      "tag": "Browser IDE",
-      "art": "app",
-      "text": "A browser IDE with a sandbox per language, a terminal, Git and an AI assistant."
     },
     {
       "repo": "claude-notify",
@@ -147,7 +147,16 @@
   ],
   "shippedExclude": [
     "KirtanUgreja",
-    "PRBot-test"
+    "PRBot",
+    "PRBot-test",
+    "VibeLens",
+    "streamlit-chat-app",
+    "IPO-Matchmaker-404-THUGS",
+    "ODOO-x-Expense-Management",
+    "SwapSkills",
+    "ODOO-x-Amalthea-OneFlow",
+    "ODOO-x-HRFLOW",
+    "CodeForge-IDE"
   ],
   "stack": [
     {
@@ -156,55 +165,87 @@
         "python",
         "typescript",
         "javascript",
-        "kotlin",
-        "php"
+        "kotlin"
       ]
     },
     {
-      "group": "AI and data",
+      "group": "AI models and APIs",
       "icons": [
-        "claude",
-        "langchain",
-        "huggingface",
+        "anthropic",
+        "openrouter",
+        "OpenAI",
+        "googlegemini",
+        "Sarvam",
+        "elevenlabs",
         "ollama",
-        "pandas",
-        "numpy",
-        "scikitlearn",
-        "jupyter"
+        "huggingface"
       ]
     },
     {
-      "group": "Frameworks",
+      "group": "Frontend and apps",
+      "icons": [
+        "react",
+        "nextdotjs",
+        "vite",
+        "tailwindcss",
+        "shadcnui",
+        "threedotjs",
+        "tauri"
+      ]
+    },
+    {
+      "group": "Backend and data",
       "icons": [
         "fastapi",
         "django",
-        "streamlit",
-        "nextdotjs",
-        "react",
         "nodedotjs",
-        "tailwindcss"
+        "pydantic",
+        "postgresql",
+        "supabase"
       ]
     },
     {
-      "group": "Automation and tools",
+      "group": "Test, ship and run",
       "icons": [
-        "n8n",
+        "Playwright",
+        "vitest",
         "docker",
-        "git",
-        "github",
-        "linux",
-        "postgresql",
-        "supabase",
-        "vercel"
+        "githubactions",
+        "vercel",
+        "render",
+        "railway",
+        "modal",
+        "posthog",
+        "n8n"
+      ]
+    },
+    {
+      "group": "Where I work",
+      "icons": [
+        "claude",
+        "VS Code",
+        "zedindustries",
+        "androidstudio",
+        "blender"
       ]
     }
   ],
   "iconNames": {
+    "anthropic": "Claude API",
+    "claude": "Claude Code",
     "nextdotjs": "Next.js",
     "nodedotjs": "Node.js",
-    "scikitlearn": "scikit-learn",
     "huggingface": "Hugging Face",
-    "tailwindcss": "Tailwind"
+    "tailwindcss": "Tailwind CSS",
+    "googlegemini": "Gemini",
+    "shadcnui": "shadcn/ui",
+    "threedotjs": "Three.js",
+    "githubactions": "GitHub Actions",
+    "zedindustries": "Zed",
+    "androidstudio": "Android Studio",
+    "elevenlabs": "ElevenLabs",
+    "openrouter": "OpenRouter",
+    "posthog": "PostHog"
   },
   "closing": [
     "Let's build something",
@@ -243,5 +284,8 @@
       "hint": "swarvani.com",
       "href": "https://www.swarvani.com"
     }
-  ]
+  ],
+  "descriptions": {
+    "Kirtan-Portfolio": "My personal portfolio site: projects, skills and experience."
+  }
 }
