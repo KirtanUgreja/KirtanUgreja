@@ -36,10 +36,10 @@
     }
   ],
   "about": [
+    "**Now:** building Swarvani AI, shipping d-design and tools for AI coding agents, and learning more ML.",
     "I build AI-powered apps and automations, and I care most about the part where real people use them.",
     "Co-founder of **Swarvani AI**, where I build the whole product: AI, web app, cloud and security.",
-    "Comfortable across backend systems, APIs, LLM agents and n8n workflows.",
-    "Computer science student who learns by shipping projects. Daily Linux user."
+    "Comfortable across backend systems, APIs, LLM agents and n8n workflows."
   ],
   "feature": {
     "name": "Swarvani AI",
@@ -287,5 +287,21 @@
   ],
   "descriptions": {
     "Kirtan-Portfolio": "My personal portfolio site: projects, skills and experience."
-  }
+  },
+  "topTools": [
+    "python",
+    "typescript",
+    "react",
+    "nextdotjs",
+    "tailwindcss",
+    "vite",
+    "fastapi",
+    "postgresql",
+    "supabase",
+    "docker",
+    "anthropic",
+    "openrouter",
+    "n8n",
+    "vercel"
+  ]
 }
