@@ -1,15 +1,15 @@
 {
  "createdAt": "2025-06-06",
  "followers": 5,
- "mergedPRs": 498,
- "repoCount": 32,
+ "mergedPRs": 38,
+ "repoCount": 19,
  "stars": 7,
  "totals": {
-  "all": 2611,
-  "commits": 466,
+  "all": 2612,
+  "commits": 467,
   "prs": 42,
   "issues": 5,
-  "lastYear": 2431
+  "lastYear": 2432
  },
  "years": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "year": 2026,
-   "total": 2421
+   "total": 2422
   }
  ],
  "days": [
@@ -160,11 +160,11 @@
   ],
   [
    "2025-07-10",
-   0
+   1
   ],
   [
    "2025-07-11",
-   8
+   7
   ],
   [
    "2025-07-12",
@@ -952,11 +952,11 @@
   ],
   [
    "2026-01-24",
-   0
+   1
   ],
   [
    "2026-01-25",
-   5
+   4
   ],
   [
    "2026-01-26",
@@ -1716,11 +1716,11 @@
   ],
   [
    "2026-08-03",
-   9
+   10
   ],
   [
    "2026-08-04",
-   49
+   48
   ],
   [
    "2026-08-05",
@@ -2272,7 +2272,7 @@
   ],
   [
    "2026-12-20",
-   0
+   1
   ]
  ],
  "calendar": [
@@ -2423,13 +2423,13 @@
    ],
    [
     "2026-01-24",
-    0
+    1
    ]
   ],
   [
    [
     "2026-01-25",
-    5
+    4
    ],
    [
     "2026-01-26",
@@ -3243,11 +3243,11 @@
    ],
    [
     "2026-08-03",
-    9
+    10
    ],
    [
     "2026-08-04",
-    49
+    48
    ],
    [
     "2026-08-05",
@@ -3839,55 +3839,35 @@
   [
    [
     "2026-12-20",
-    0
+    1
    ]
   ]
  ],
  "languages": [
   {
    "name": "JavaScript",
-   "size": 37254374,
+   "size": 9041151,
    "color": "#f1e05a"
   },
   {
-   "name": "Python",
-   "size": 27772876,
-   "color": "#3572A5"
-  },
-  {
    "name": "TypeScript",
-   "size": 12526402,
+   "size": 4697465,
    "color": "#3178c6"
   },
   {
    "name": "HTML",
-   "size": 4347667,
+   "size": 1306705,
    "color": "#e34c26"
   },
   {
+   "name": "Python",
+   "size": 819133,
+   "color": "#3572A5"
+  },
+  {
    "name": "CSS",
-   "size": 2157185,
+   "size": 391238,
    "color": "#663399"
-  },
-  {
-   "name": "PLpgSQL",
-   "size": 1635395,
-   "color": "#336790"
-  },
-  {
-   "name": "Jupyter Notebook",
-   "size": 876499,
-   "color": "#DA5B0B"
-  },
-  {
-   "name": "Rust",
-   "size": 751375,
-   "color": "#dea584"
-  },
-  {
-   "name": "Kotlin",
-   "size": 292333,
-   "color": "#A97BFF"
   },
   {
    "name": "PHP",
@@ -3895,44 +3875,39 @@
    "color": "#4F5D95"
   },
   {
-   "name": "Go",
-   "size": 145452,
-   "color": "#00ADD8"
+   "name": "Rust",
+   "size": 184525,
+   "color": "#dea584"
   },
   {
    "name": "Shell",
-   "size": 101427,
+   "size": 89591,
    "color": "#89e051"
   },
   {
-   "name": "Cython",
-   "size": 64699,
-   "color": "#fedf5b"
-  },
-  {
-   "name": "Dart",
-   "size": 41962,
-   "color": "#00B4AB"
+   "name": "Go",
+   "size": 36363,
+   "color": "#00ADD8"
   },
   {
    "name": "PowerShell",
-   "size": 34900,
+   "size": 25867,
    "color": "#012456"
   },
   {
-   "name": "Java",
-   "size": 33144,
-   "color": "#b07219"
-  },
-  {
-   "name": "Svelte",
-   "size": 20459,
-   "color": "#ff3e00"
+   "name": "PLpgSQL",
+   "size": 20674,
+   "color": "#336790"
   },
   {
    "name": "Dockerfile",
-   "size": 10680,
+   "size": 8955,
    "color": "#384d54"
+  },
+  {
+   "name": "Java",
+   "size": 8286,
+   "color": "#b07219"
   },
   {
    "name": "Solidity",
@@ -3951,6 +3926,16 @@
   }
  ],
  "publicRepos": [
+  {
+   "name": "KirtanUgreja",
+   "description": null,
+   "url": "https://github.com/KirtanUgreja/KirtanUgreja",
+   "homepage": null,
+   "stars": 0,
+   "pushedAt": "2026-12-20",
+   "lang": "JavaScript",
+   "langColor": "#f1e05a"
+  },
   {
    "name": "claude-bootstrap",
    "description": "One command to set up any project folder for Claude Code",
@@ -4048,16 +4033,6 @@
    "homepage": null,
    "stars": 0,
    "pushedAt": "2026-04-25",
-   "lang": null,
-   "langColor": null
-  },
-  {
-   "name": "KirtanUgreja",
-   "description": null,
-   "url": "https://github.com/KirtanUgreja/KirtanUgreja",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-03-24",
    "lang": null,
    "langColor": null
   },
