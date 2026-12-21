@@ -2,14 +2,14 @@
  "createdAt": "2025-06-06",
  "followers": 5,
  "mergedPRs": 19,
- "repoCount": 10,
+ "repoCount": 11,
  "stars": 4,
  "totals": {
-  "all": 2572,
-  "commits": 395,
+  "all": 2586,
+  "commits": 404,
   "prs": 21,
   "issues": 1,
-  "lastYear": 2427
+  "lastYear": 2441
  },
  "years": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "year": 2026,
-   "total": 2417
+   "total": 2431
   }
  ],
  "days": [
@@ -2256,7 +2256,7 @@
   ],
   [
    "2026-12-16",
-   11
+   12
   ],
   [
    "2026-12-17",
@@ -2276,7 +2276,7 @@
   ],
   [
    "2026-12-21",
-   3
+   16
   ]
  ],
  "calendar": [
@@ -3821,7 +3821,7 @@
    ],
    [
     "2026-12-16",
-    11
+    12
    ],
    [
     "2026-12-17",
@@ -3843,7 +3843,7 @@
    ],
    [
     "2026-12-21",
-    3
+    16
    ]
   ]
  ],
@@ -3934,11 +3934,21 @@
    "name": "Kirtan-Portfolio",
    "description": "My portfolio: paper kites from Uttarayan made in Blender, flying with three.js, plus a small kite fight game. Built with Next.js.",
    "url": "https://github.com/KirtanUgreja/Kirtan-Portfolio",
-   "homepage": "https://kirtan-portfolio-sigma.vercel.app",
+   "homepage": "https://www.kirtanugreja.me",
    "stars": 0,
    "pushedAt": "2026-12-21",
    "lang": "TypeScript",
    "langColor": "#3178c6"
+  },
+  {
+   "name": "KirtanUgreja.github.io",
+   "description": null,
+   "url": "https://github.com/KirtanUgreja/KirtanUgreja.github.io",
+   "homepage": null,
+   "stars": 0,
+   "pushedAt": "2026-12-21",
+   "lang": null,
+   "langColor": null
   },
   {
    "name": "claude-bootstrap",
