@@ -1,15 +1,15 @@
 {
  "createdAt": "2025-06-06",
- "followers": 5,
+ "followers": 6,
  "mergedPRs": 19,
  "repoCount": 11,
  "stars": 4,
  "totals": {
-  "all": 2586,
-  "commits": 404,
+  "all": 2596,
+  "commits": 414,
   "prs": 21,
   "issues": 1,
-  "lastYear": 2441
+  "lastYear": 2451
  },
  "years": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "year": 2026,
-   "total": 2431
+   "total": 2441
   }
  ],
  "days": [
@@ -2276,15 +2276,15 @@
   ],
   [
    "2026-12-21",
-   16
+   26
+  ],
+  [
+   "2026-12-22",
+   0
   ]
  ],
  "calendar": [
   [
-   [
-    "2025-12-22",
-    0
-   ],
    [
     "2025-12-23",
     0
@@ -3843,7 +3843,11 @@
    ],
    [
     "2026-12-21",
-    16
+    26
+   ],
+   [
+    "2026-12-22",
+    0
    ]
   ]
  ],
@@ -3855,12 +3859,12 @@
   },
   {
    "name": "TypeScript",
-   "size": 1716433,
+   "size": 1719073,
    "color": "#3178c6"
   },
   {
    "name": "HTML",
-   "size": 1306033,
+   "size": 1311886,
    "color": "#e34c26"
   },
   {
@@ -3870,7 +3874,7 @@
   },
   {
    "name": "CSS",
-   "size": 298674,
+   "size": 300037,
    "color": "#663399"
   },
   {
@@ -3880,7 +3884,7 @@
   },
   {
    "name": "Shell",
-   "size": 65054,
+   "size": 65401,
    "color": "#89e051"
   },
   {
@@ -3926,7 +3930,7 @@
    "url": "https://github.com/KirtanUgreja/KirtanUgreja",
    "homepage": null,
    "stars": 0,
-   "pushedAt": "2026-12-21",
+   "pushedAt": "2026-12-22",
    "lang": "JavaScript",
    "langColor": "#f1e05a"
   },
@@ -3935,6 +3939,66 @@
    "description": "My portfolio: paper kites from Uttarayan made in Blender, flying with three.js, plus a small kite fight game. Built with Next.js.",
    "url": "https://github.com/KirtanUgreja/Kirtan-Portfolio",
    "homepage": "https://www.kirtanugreja.me",
+   "stars": 0,
+   "pushedAt": "2026-12-21",
+   "lang": "TypeScript",
+   "langColor": "#3178c6"
+  },
+  {
+   "name": "claude-bootstrap",
+   "description": "One command to set up any project folder for Claude Code",
+   "url": "https://github.com/KirtanUgreja/claude-bootstrap",
+   "homepage": null,
+   "stars": 0,
+   "pushedAt": "2026-12-21",
+   "lang": "JavaScript",
+   "langColor": "#f1e05a"
+  },
+  {
+   "name": "jev-mail",
+   "description": "AI Gmail organizer Chrome/Brave extension: auto-label Gmail, classify emails, and safely bulk-clean junk with undo. Uses your own OpenRouter or TypeSafe key, no server.",
+   "url": "https://github.com/KirtanUgreja/jev-mail",
+   "homepage": "https://github.com/KirtanUgreja/jev-mail",
+   "stars": 2,
+   "pushedAt": "2026-12-21",
+   "lang": "JavaScript",
+   "langColor": "#f1e05a"
+  },
+  {
+   "name": "shipsafe",
+   "description": "Security and code-quality guardrails for any stack. Three Agent Skills, seven commands, two read-only review agents. Works in Claude Code, Cursor, Codex, Copilot, Gemini CLI, opencode.",
+   "url": "https://github.com/KirtanUgreja/shipsafe",
+   "homepage": null,
+   "stars": 1,
+   "pushedAt": "2026-12-21",
+   "lang": "Shell",
+   "langColor": "#89e051"
+  },
+  {
+   "name": "d-design",
+   "description": "Open-source AI deck maker that designs, not templates. Type a brief and get a designer-quality presentation as one offline HTML file, with every slide checked in Chromium and every number traced to a source.",
+   "url": "https://github.com/KirtanUgreja/d-design",
+   "homepage": null,
+   "stars": 1,
+   "pushedAt": "2026-12-21",
+   "lang": "Python",
+   "langColor": "#3572A5"
+  },
+  {
+   "name": "claude-notify",
+   "description": "Plays a sound and shows a desktop notification when Claude Code is waiting for your permission or input. macOS, Linux, Windows.",
+   "url": "https://github.com/KirtanUgreja/claude-notify",
+   "homepage": null,
+   "stars": 0,
+   "pushedAt": "2026-12-21",
+   "lang": "Shell",
+   "langColor": "#89e051"
+  },
+  {
+   "name": "CommitChain",
+   "description": "CommitChain is a decentralized accountability dApp where users lock ETH as a stake on a personal commitment (for example, “exercise 5 days this week”), nominate friends as on-chain verifiers, and automatically lose or recover their stake based on a verifier vote when the deadline expires.",
+   "url": "https://github.com/KirtanUgreja/CommitChain",
+   "homepage": null,
    "stars": 0,
    "pushedAt": "2026-12-21",
    "lang": "TypeScript",
@@ -3951,72 +4015,12 @@
    "langColor": null
   },
   {
-   "name": "claude-bootstrap",
-   "description": "One command to set up any project folder for Claude Code",
-   "url": "https://github.com/KirtanUgreja/claude-bootstrap",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-12-15",
-   "lang": "JavaScript",
-   "langColor": "#f1e05a"
-  },
-  {
-   "name": "d-design",
-   "description": "Open-source AI deck maker that designs, not templates. Type a brief and get a designer-quality presentation as one offline HTML file, with every slide checked in Chromium and every number traced to a source.",
-   "url": "https://github.com/KirtanUgreja/d-design",
-   "homepage": null,
-   "stars": 1,
-   "pushedAt": "2026-11-26",
-   "lang": "Python",
-   "langColor": "#3572A5"
-  },
-  {
-   "name": "jev-mail",
-   "description": "AI Gmail organizer Chrome/Brave extension: auto-label Gmail, classify emails, and safely bulk-clean junk with undo. Uses your own OpenRouter or TypeSafe key, no server.",
-   "url": "https://github.com/KirtanUgreja/jev-mail",
-   "homepage": "https://github.com/KirtanUgreja/jev-mail",
-   "stars": 2,
-   "pushedAt": "2026-10-07",
-   "lang": "JavaScript",
-   "langColor": "#f1e05a"
-  },
-  {
-   "name": "shipsafe",
-   "description": "Security and code-quality guardrails for any stack. Three Agent Skills, seven commands, two read-only review agents. Works in Claude Code, Cursor, Codex, Copilot, Gemini CLI, opencode.",
-   "url": "https://github.com/KirtanUgreja/shipsafe",
-   "homepage": null,
-   "stars": 1,
-   "pushedAt": "2026-08-10",
-   "lang": "Shell",
-   "langColor": "#89e051"
-  },
-  {
-   "name": "claude-notify",
-   "description": "Plays a sound and shows a desktop notification when Claude Code is waiting for your permission or input. macOS, Linux, Windows.",
-   "url": "https://github.com/KirtanUgreja/claude-notify",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-07-31",
-   "lang": "Shell",
-   "langColor": "#89e051"
-  },
-  {
    "name": "TransitOps",
    "description": "TransitOps Smart Transport Operations Platform (Hackathon Edition)",
    "url": "https://github.com/KirtanUgreja/TransitOps",
    "homepage": null,
    "stars": 0,
    "pushedAt": "2026-07-12",
-   "lang": "TypeScript",
-   "langColor": "#3178c6"
-  },
-  {
-   "name": "CommitChain",
-   "description": "CommitChain is a decentralized accountability dApp where users lock ETH as a stake on a personal commitment (for example, “exercise 5 days this week”), nominate friends as on-chain verifiers, and automatically lose or recover their stake based on a verifier vote when the deadline expires.",
-   "url": "https://github.com/KirtanUgreja/CommitChain",
-   "homepage": null,
-   "stars": 0,
-   "pushedAt": "2026-05-18",
    "lang": "TypeScript",
    "langColor": "#3178c6"
   },
