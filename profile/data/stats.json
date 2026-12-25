@@ -2289,14 +2289,14 @@
   [
    "2026-12-24",
    0
+  ],
+  [
+   "2026-12-25",
+   0
   ]
  ],
  "calendar": [
   [
-   [
-    "2025-12-25",
-    0
-   ],
    [
     "2025-12-26",
     0
@@ -3856,6 +3856,10 @@
    [
     "2026-12-24",
     0
+   ],
+   [
+    "2026-12-25",
+    0
    ]
   ]
  ],
@@ -3938,7 +3942,7 @@
    "url": "https://github.com/KirtanUgreja/KirtanUgreja",
    "homepage": null,
    "stars": 0,
-   "pushedAt": "2026-12-24",
+   "pushedAt": "2026-12-25",
    "lang": "JavaScript",
    "langColor": "#f1e05a"
   },
