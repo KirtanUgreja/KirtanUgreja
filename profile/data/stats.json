@@ -2,14 +2,14 @@
  "createdAt": "2025-06-06",
  "followers": 6,
  "mergedPRs": 19,
- "repoCount": 11,
+ "repoCount": 12,
  "stars": 4,
  "totals": {
-  "all": 2610,
+  "all": 2611,
   "commits": 414,
   "prs": 21,
   "issues": 1,
-  "lastYear": 2455
+  "lastYear": 2456
  },
  "years": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "year": 2026,
-   "total": 2455
+   "total": 2456
   }
  ],
  "days": [
@@ -2248,7 +2248,7 @@
   ],
   [
    "2026-12-14",
-   38
+   39
   ],
   [
    "2026-12-15",
@@ -2313,14 +2313,14 @@
   [
    "2026-12-30",
    0
+  ],
+  [
+   "2026-12-31",
+   0
   ]
  ],
  "calendar": [
   [
-   [
-    "2025-12-31",
-    0
-   ],
    [
     "2026-01-01",
     0
@@ -3811,7 +3811,7 @@
    ],
    [
     "2026-12-14",
-    38
+    39
    ],
    [
     "2026-12-15",
@@ -3880,6 +3880,10 @@
    [
     "2026-12-30",
     0
+   ],
+   [
+    "2026-12-31",
+    0
    ]
   ]
  ],
@@ -3891,12 +3895,12 @@
   },
   {
    "name": "TypeScript",
-   "size": 1719073,
+   "size": 2246831,
    "color": "#3178c6"
   },
   {
    "name": "HTML",
-   "size": 1311886,
+   "size": 1312269,
    "color": "#e34c26"
   },
   {
@@ -3906,7 +3910,7 @@
   },
   {
    "name": "CSS",
-   "size": 300037,
+   "size": 380792,
    "color": "#663399"
   },
   {
@@ -3962,7 +3966,7 @@
    "url": "https://github.com/KirtanUgreja/KirtanUgreja",
    "homepage": null,
    "stars": 0,
-   "pushedAt": "2026-12-30",
+   "pushedAt": "2026-12-31",
    "lang": "JavaScript",
    "langColor": "#f1e05a"
   },
@@ -4045,6 +4049,16 @@
    "pushedAt": "2026-12-21",
    "lang": null,
    "langColor": null
+  },
+  {
+   "name": "RAM-FOODS---Complete-Manufacturing-ERP",
+   "description": null,
+   "url": "https://github.com/KirtanUgreja/RAM-FOODS---Complete-Manufacturing-ERP",
+   "homepage": "https://ram-foods-complete-manufacturing-er.vercel.app",
+   "stars": 0,
+   "pushedAt": "2026-12-21",
+   "lang": "TypeScript",
+   "langColor": "#3178c6"
   },
   {
    "name": "TransitOps",
