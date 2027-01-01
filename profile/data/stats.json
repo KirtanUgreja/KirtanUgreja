@@ -2,14 +2,14 @@
  "createdAt": "2025-06-06",
  "followers": 6,
  "mergedPRs": 19,
- "repoCount": 12,
+ "repoCount": 14,
  "stars": 4,
  "totals": {
-  "all": 2611,
-  "commits": 414,
-  "prs": 21,
-  "issues": 1,
-  "lastYear": 2456
+  "all": 2643,
+  "commits": 439,
+  "prs": 22,
+  "issues": 2,
+  "lastYear": 2488
  },
  "years": [
   {
@@ -18,7 +18,11 @@
   },
   {
    "year": 2026,
-   "total": 2456
+   "total": 2464
+  },
+  {
+   "year": 2027,
+   "total": 24
   }
  ],
  "days": [
@@ -2316,15 +2320,15 @@
   ],
   [
    "2026-12-31",
-   0
+   8
+  ],
+  [
+   "2027-01-01",
+   24
   ]
  ],
  "calendar": [
   [
-   [
-    "2026-01-01",
-    0
-   ],
    [
     "2026-01-02",
     0
@@ -3883,19 +3887,23 @@
    ],
    [
     "2026-12-31",
-    0
+    8
+   ],
+   [
+    "2027-01-01",
+    24
    ]
   ]
  ],
  "languages": [
   {
    "name": "JavaScript",
-   "size": 8995085,
+   "size": 8995145,
    "color": "#f1e05a"
   },
   {
    "name": "TypeScript",
-   "size": 2246831,
+   "size": 2295304,
    "color": "#3178c6"
   },
   {
@@ -3910,7 +3918,7 @@
   },
   {
    "name": "CSS",
-   "size": 380792,
+   "size": 390670,
    "color": "#663399"
   },
   {
@@ -3920,8 +3928,13 @@
   },
   {
    "name": "Shell",
-   "size": 65401,
+   "size": 76198,
    "color": "#89e051"
+  },
+  {
+   "name": "Objective-C",
+   "size": 59692,
+   "color": "#438eff"
   },
   {
    "name": "Go",
@@ -3966,9 +3979,29 @@
    "url": "https://github.com/KirtanUgreja/KirtanUgreja",
    "homepage": null,
    "stars": 0,
-   "pushedAt": "2026-12-31",
+   "pushedAt": "2027-01-01",
    "lang": "JavaScript",
    "langColor": "#f1e05a"
+  },
+  {
+   "name": "eave",
+   "description": "Slide along the edges of your Mac's trackpad to change volume and brightness, skip through a video or open an app. Free, 2.8 MB, written in Blood.",
+   "url": "https://github.com/KirtanUgreja/eave",
+   "homepage": "https://eave.byku.dev",
+   "stars": 0,
+   "pushedAt": "2027-01-01",
+   "lang": "Objective-C",
+   "langColor": "#438eff"
+  },
+  {
+   "name": "eave-website",
+   "description": "The website for Eave, a Mac app that turns the edges of your trackpad into sliders",
+   "url": "https://github.com/KirtanUgreja/eave-website",
+   "homepage": "https://eave.byku.dev",
+   "stars": 0,
+   "pushedAt": "2027-01-01",
+   "lang": "TypeScript",
+   "langColor": "#3178c6"
   },
   {
    "name": "Kirtan-Portfolio",
